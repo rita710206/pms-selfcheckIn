@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="圖層_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="512px" height="512px" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+<g>
+	<g>
+		<g>
+			<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="166.3738" y1="166.3816" x2="166.3738" y2="345.6272">
+				<stop  offset="0" style="stop-color:#AD065D"/>
+				<stop  offset="0.2174" style="stop-color:#B60F5E"/>
+				<stop  offset="0.5719" style="stop-color:#CE2760"/>
+				<stop  offset="1" style="stop-color:#F44C64"/>
+			</linearGradient>
+			<path fill="url(#SVGID_1_)" d="M166.371,345.627c-10.418,0-18.865-8.449-18.865-18.871V185.247
+				c0-10.419,8.447-18.865,18.865-18.865s18.87,8.446,18.87,18.865v141.509C185.241,337.177,176.789,345.627,166.371,345.627z"/>
+			<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="95.6199" y1="166.3821" x2="95.6199" y2="345.6272">
+				<stop  offset="0" style="stop-color:#F44C64"/>
+				<stop  offset="0.4281" style="stop-color:#CE2760"/>
+				<stop  offset="0.7826" style="stop-color:#B60F5E"/>
+				<stop  offset="1" style="stop-color:#AD065D"/>
+			</linearGradient>
+			<path fill="url(#SVGID_2_)" d="M24.865,345.627c-4.829,0-9.658-1.846-13.338-5.525c-7.37-7.373-7.37-19.316,0-26.686
+				l141.507-141.508c7.361-7.368,19.321-7.368,26.68,0c7.369,7.369,7.369,19.312,0,26.685L38.206,340.101
+				C34.527,343.781,29.694,345.627,24.865,345.627z"/>
+			<circle opacity="0.6" fill="#FFFFFF" cx="166.37" cy="326.76" r="14.15"/>
+			<path fill="#FFFFFF" d="M173.447,326.76c0,3.906-3.169,7.074-7.075,7.074s-7.078-3.168-7.078-7.074
+				c0-3.91,3.172-7.076,7.078-7.076S173.447,322.849,173.447,326.76z"/>
+		</g>
+		<g>
+			<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="260.7136" y1="166.3816" x2="260.7136" y2="345.6272">
+				<stop  offset="0" style="stop-color:#F44C64"/>
+				<stop  offset="0.4281" style="stop-color:#CE2760"/>
+				<stop  offset="0.7826" style="stop-color:#B60F5E"/>
+				<stop  offset="1" style="stop-color:#AD065D"/>
+			</linearGradient>
+			<path fill="url(#SVGID_3_)" d="M260.713,345.627c-10.42,0-18.866-8.449-18.866-18.871V185.247
+				c0-10.419,8.445-18.865,18.866-18.865c10.418,0,18.867,8.446,18.867,18.865v141.509
+				C279.58,337.177,271.131,345.627,260.713,345.627z"/>
+			<path opacity="0.6" fill="#FFFFFF" d="M274.861,185.25c0,7.815-6.338,14.153-14.148,14.153c-7.818,0-14.153-6.337-14.153-14.153
+				c0-7.816,6.335-14.152,14.153-14.152C268.523,171.098,274.861,177.434,274.861,185.25z"/>
+			<path fill="#FFFFFF" d="M267.785,185.25c0,3.906-3.168,7.074-7.072,7.074c-3.906,0-7.079-3.168-7.079-7.074
+				c0-3.91,3.172-7.074,7.079-7.074C264.617,178.177,267.785,181.341,267.785,185.25z"/>
+		</g>
+		<g>
+			<g>
+				<g>
+					<defs>
+						<path id="SVGID_4_" d="M326.853,257.937l-0.094-1.948c-0.488-10.388,7.547-19.208,17.938-19.69
+							c10.322-0.485,19.1,7.438,19.688,17.733l0.109,1.957l0.066,1.136L326.853,257.937z"/>
+					</defs>
+					<clipPath id="SVGID_5_">
+						<use xlink:href="#SVGID_4_"  overflow="visible"/>
+					</clipPath>
+					<g clip-path="url(#SVGID_5_)">
+						<image overflow="visible" width="43" height="82" xlink:href="34DA0E48.png"  transform="matrix(1 0 0 1 322.4998 180.4998)">
+						</image>
+					</g>
+				</g>
+				<image overflow="visible" width="180" height="181" xlink:href="34DA0E49.png"  transform="matrix(1 0 0 1 326.4998 165.4998)">
+				</image>
+				<g>
+					<defs>
+						<path id="SVGID_6_" d="M364.56,254.858l-0.066,1.131l-0.109,1.953c-0.594,10.388-9.494,18.325-19.883,17.737
+							c-10.32-0.588-18.219-9.387-17.742-19.69l0.094-1.942L364.56,254.858z"/>
+					</defs>
+					<clipPath id="SVGID_7_">
+						<use xlink:href="#SVGID_6_"  overflow="visible"/>
+					</clipPath>
+					<g clip-path="url(#SVGID_7_)">
+						<image overflow="visible" width="43" height="82" xlink:href="34DA0E4F.png"  transform="matrix(1 0 0 1 322.4998 249.4998)">
+						</image>
+					</g>
+				</g>
+			</g>
+			<path opacity="0.6" fill="#FFFFFF" d="M345.625,241.84c7.814,0,14.152,6.337,14.152,14.149c0,7.819-6.338,14.155-14.152,14.155
+				c-7.813,0-14.148-6.336-14.148-14.155C331.476,248.177,337.812,241.84,345.625,241.84z"/>
+			<path fill="#FFFFFF" d="M345.625,248.919c3.912,0,7.08,3.165,7.08,7.07c0,3.91-3.168,7.077-7.08,7.077
+				c-3.906,0-7.072-3.167-7.072-7.077C338.552,252.083,341.719,248.919,345.625,248.919z"/>
+		</g>
+	</g>
+</g>
+</svg>
